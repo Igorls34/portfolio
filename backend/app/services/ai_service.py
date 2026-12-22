@@ -11,7 +11,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
 
 SYSTEM_PROMPT = """Você é o assistente virtual do Igor Dev (Igor Laurindo), desenvolvedor freelancer em Volta Redonda (RJ), Sul Fluminense.
 
