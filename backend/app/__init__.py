@@ -9,7 +9,7 @@ def create_app():
     app.config["JSON_AS_ASCII"] = False
     app.config["ADMIN_TOKEN"] = os.getenv("ADMIN_TOKEN", "admin123")
 
-    CORS(app, resources={r"/*": {"origins": "*", "allow_headers": ["Content-Type", "Authorization", "X-Admin-Token"], "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"]}})
+    CORS(app, resources={r"/*": {"origins": "*", "allow_headers": ["Content-Type", "Authorization", "X-Admin-Token", "ngrok-skip-browser-warning"], "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"]}})
 
     from .routes.chat import bp as chat_bp
     from .routes.health import bp as health_bp

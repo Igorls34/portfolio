@@ -38,7 +38,7 @@
   async function fetchJson(path, options) {
     options = options || {};
     var url = getBaseUrl() + path;
-    var headers = Object.assign({ 'Accept': 'application/json' }, options.headers || {});
+    var headers = Object.assign({ 'Accept': 'application/json', 'ngrok-skip-browser-warning': 'true' }, options.headers || {});
     if (options.body && !headers['Content-Type']) headers['Content-Type'] = 'application/json';
     if (options.admin) {
       var token = options.token || getAdminToken();
