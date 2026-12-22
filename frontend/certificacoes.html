@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="no-js">
+<head>
+  <script>document.documentElement.className = 'js';</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <script>(function(){try{var t=localStorage.getItem('portfolio_theme'); if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';} document.documentElement.setAttribute('data-theme',t); var m=document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute('content', t==='light'?'#f6f8fc':'#050505');}catch(e){}})();</script>
+  <title>Certificações | IgorDev</title>
+  <meta name="description" content="Certificações e credenciais de Igor Laurindo em Python, dados, IA, automação e cibersegurança.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/navigation.css">
+  <link rel="stylesheet" href="./assets/css/hero.css">
+  <link rel="stylesheet" href="./assets/css/sections.css">
+  <link rel="stylesheet" href="./assets/css/contact.css">
+  <link rel="stylesheet" href="./assets/css/pages.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+  <link rel="stylesheet" href="./assets/css/effects.css">
+  <link rel="stylesheet" href="./assets/css/chat.css">
+  <style>
+    .content-error{display:none;max-width:1120px;margin:20px auto 0;padding:0 20px;position:relative;z-index:5;}
+    .content-error__inner{background:rgba(127,29,29,.18);border:1px solid rgba(248,113,113,.28);color:#fecaca;padding:22px;border-radius:16px;}
+    .content-error__title{font-weight:700;margin:0 0 8px;color:var(--text-white);}
+    .content-error__msg{margin:0 0 16px;color:#fca5a5;line-height:1.6;}
+  </style>
+</head>
+<body data-page="certifications">
+  <a href="#main-content" class="skip-to-content">Pular para o conteúdo</a>
+  <div class="scroll-progress"></div>
+
+  <header>
+    <div class="header-container">
+      <a href="./index.html" class="logo">Igor<span>Dev</span></a>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ativar modo claro" aria-pressed="false" title="Modo claro"><i class="fa-solid fa-sun"></i><span data-theme-label>Claro</span></button>
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      </div>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="./index.html">Início</a></li>
+          <li><a href="./index.html#about">Sobre</a></li>
+          <li><a href="./projetos.html">Projetos</a></li>
+          <li data-cert-nav><a href="./certificacoes.html" class="active">Certificações</a></li>
+          <li><a href="./index.html#contact">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero__inner">
+        <div class="page-breadcrumb"><a href="./index.html">Início</a> <span>/</span> <span>Certificações</span></div>
+        <p class="page-kicker">Formação & credenciais</p>
+        <h1 class="page-title">Certificações & <em class="hl">aprendizado</em></h1>
+        <p class="page-subtitle">Minha base técnica em evolução contínua: Python, dados, IA, automação e cibersegurança. Clique em um certificado para ver os detalhes.</p>
+      </div>
+    </section>
+
+    <div id="content-error" class="content-error" aria-live="polite"></div>
+
+    <section class="certs-section" id="certifications" aria-label="Certificações" data-cert-section style="padding-top: 30px;">
+      <div class="section-container container">
+        <div class="list-toolbar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input id="certs-search" class="search-input" type="search" placeholder="Buscar certificação por nome, emissor, ano ou tema..." aria-label="Buscar certificações" data-list-search data-search-target="#certs-grid" data-search-count="#certs-search-count" data-category-target="#certs-categories" data-search-empty="#certs-search-empty" autocomplete="off">
+          </div>
+          <div class="search-meta" id="certs-search-count" data-label-plural="certificações">Carregando...</div>
+        </div>
+        <div class="category-filter" id="certs-categories" aria-label="Filtrar por categoria"></div>
+        <div class="certs-grid row g-2 g-md-3" id="certs-grid" aria-live="polite"></div>
+        <div id="certs-search-empty" class="search-empty" role="status" aria-live="polite">
+          Nenhuma certificação encontrada para essa busca. Tente outro termo (ex.: Python, DIO, IA, 2026).
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade cert-viewer" id="certificateViewer" tabindex="-1" aria-labelledby="certificateViewerTitle" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen cert-viewer__dialog">
+        <div class="modal-content">
+          <div class="modal-header cert-viewer__toolbar">
+            <h2 class="modal-title cert-viewer__title" id="certificateViewerTitle"></h2>
+            <div class="cert-viewer__controls" role="group" aria-label="Controles do certificado">
+              <button class="btn btn-outline-light cert-viewer__button" type="button" data-cert-zoom="out" aria-label="Reduzir zoom" title="Reduzir zoom"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+              <span class="cert-viewer__zoom" data-cert-zoom-level aria-live="polite">100%</span>
+              <button class="btn btn-outline-light cert-viewer__button" type="button" data-cert-zoom="in" aria-label="Ampliar zoom" title="Ampliar zoom"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+              <button class="btn btn-outline-light cert-viewer__button" type="button" data-cert-zoom="reset" aria-label="Restaurar tamanho" title="Restaurar tamanho"><i class="fa-solid fa-expand" aria-hidden="true"></i></button>
+              <button class="btn-close btn-close-white" type="button" data-bs-dismiss="modal" aria-label="Fechar visualizador"></button>
+            </div>
+          </div>
+          <div class="modal-body cert-viewer__stage">
+            <img class="cert-viewer__image" alt="" draggable="false">
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+            <a href="./index.html" class="site-footer__logo">Igor<span>Dev</span></a>
+            <p class="site-footer__tagline">Sites, automações e IA para Volta Redonda e região.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Navegação do rodapé">
+            <h4>Navegação</h4>
+            <ul>
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./projetos.html">Projetos</a></li>
+                <li><a href="./certificacoes.html">Certificações</a></li>
+                <li><a href="./index.html#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="site-footer__bottom">
+        <div class="container">
+            <p>&copy; 2026 IgorDev. Todos os direitos reservados.</p>
+            <p class="footer-legal"><a href="./privacidade.html">Política de Privacidade</a></p>
+        </div>
+    </div>
+</footer>
+
+  <script>window.PORTFOLIO_API_BASE = window.PORTFOLIO_API_BASE || 'http://127.0.0.1:5000/api/v1';</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/theme.js"></script>
+  <script src="./assets/js/core.js"></script>
+  <script src="./assets/js/api.js"></script>
+  <script src="./assets/js/content.js"></script>
+  <script src="./assets/js/visual-effects.js"></script>
+  <script src="./assets/js/navigation.js"></script>
+  <script src="./assets/js/list-search.js"></script>
+  <script src="./assets/js/certificate-viewer.js"></script>
+  <script src="./assets/js/chat.js"></script>
+</body>
+</html>

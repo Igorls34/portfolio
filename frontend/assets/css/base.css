@@ -1,0 +1,237 @@
+﻿/* Bootstrap Reboot fornece o reset base; estes tokens e regras personalizam o tema. */
+
+:root {
+    /* Paleta simplificada: tons de azul, branco e preto */
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-glow: rgba(59, 130, 246, 0.35);
+    --accent: #60a5fa;
+    --accent-glow: rgba(59, 130, 246, 0.20);
+    --bg-dark: #050505;
+    --bg-card: #0a0a0a;
+    --bg-card-hover: #111111;
+    --bg-surface: #0d0d10;
+    --text-white: #f5f7fa;
+    --text-muted: #a1a9b5;
+    --border-color: #1f1f1f;
+    --border-glow: rgba(59, 130, 246, 0.15);
+    --gradient-1: linear-gradient(135deg, #1d4ed8, #3b82f6, #60a5fa);
+    --gradient-2: linear-gradient(135deg, #2563eb, #3b82f6);
+    --gradient-3: linear-gradient(90deg, #2563eb, #60a5fa, #2563eb);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) var(--bg-dark);
+    overflow-x: clip;
+    color-scheme: dark;
+}
+
+html[data-theme="light"] {
+    color-scheme: light;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --accent: #3b82f6;
+    --accent-glow: rgba(37, 99, 235, 0.12);
+    --bg-dark: #f7f9fc;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f2f6fb;
+    --bg-surface: #eef3f8;
+    --text-white: #111827;
+    --text-muted: #4b5563;
+    --border-color: #d9e2ec;
+    --border-glow: rgba(37, 99, 235, 0.10);
+    --header-bg: rgba(247, 249, 252, 0.84);
+    --header-bg-scrolled: rgba(247, 249, 252, 0.96);
+    --header-border: rgba(17, 24, 39, 0.08);
+    --surface-soft: rgba(17, 24, 39, 0.03);
+    --surface-soft-2: rgba(17, 24, 39, 0.05);
+    --input-bg: #ffffff;
+    --input-border: #cfd8e3;
+    --shadow-soft: 0 10px 30px rgba(17, 24, 39, 0.08);
+    --scrollbar-thumb: #c7d2e1;
+}
+
+:root {
+    --header-bg: rgba(5, 5, 5, 0.75);
+    --header-bg-scrolled: rgba(5, 5, 5, 0.9);
+    --header-border: rgba(255, 255, 255, 0.05);
+    --surface-soft: rgba(255,255,255,0.03);
+    --surface-soft-2: rgba(255,255,255,0.06);
+    --input-bg: #0b0b0d;
+    --input-border: #2a2a30;
+    --scrollbar-thumb: #1f1f1f;
+}
+
+::selection {
+    background: rgba(59, 130, 246, 0.28);
+    color: var(--text-white);
+}
+
+/* Compensa o header fixo ao navegar por ancora, senao o titulo da
+   secao fica escondido atras dele. */
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', 'Arial', sans-serif;
+    color: var(--text-white);
+    line-height: 1.6;
+    background-color: var(--bg-dark);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        background-color 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        border-color 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+img { max-width: 100%; }
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Focus visible consistente (teclado) */
+:where(a, button, input, textarea, [tabindex]):focus-visible {
+    outline: 2px solid rgba(96, 165, 250, 0.9);
+    outline-offset: 3px;
+}
+:where(input, textarea):focus-visible {
+    outline: none; /* inputs usam box-shadow propio */
+}
+
+/* ============ CUSTOM SCROLLBAR ============ */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1f1f1f;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #333;
+}
+
+/* ============ CUSTOM CURSOR ============ */
+.cursor {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: width 0.3s, height 0.3s, border-color 0.3s;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+}
+
+.cursor-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--primary);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+}
+
+.cursor.hover {
+    width: 50px;
+    height: 50px;
+    border-color: var(--accent);
+    background: rgba(59, 130, 246, 0.10);
+}
+
+/* ============ SCROLL PROGRESS BAR ============ */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: var(--gradient-3);
+    background-size: 200% 100%;
+    animation: gradientShift 4s ease infinite;
+    z-index: 10000;
+    border-radius: 0 2px 2px 0;
+    transition: width 0.1s linear;
+    box-shadow: 0 0 10px var(--primary-glow);
+}
+
+@keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* ============ SKIP TO CONTENT ============ */
+.skip-to-content {
+    position: absolute;
+    top: -100%;
+    left: 16px;
+    background: var(--gradient-2);
+    color: var(--text-white);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    z-index: 10001;
+    transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+    top: 16px;
+}
+
+/* ============ CONTAINERS ============ */
+.section-container {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: clamp(2rem, 4.5vw, 2.8rem);
+    margin-bottom: 56px;
+    font-weight: 800;
+    position: relative;
+    letter-spacing: -0.5px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 72px;
+    height: 4px;
+    margin: 18px auto 0;
+    border-radius: 999px;
+    background: var(--gradient-2);
+    opacity: 0.9;
+}
+
+
+html[data-theme="light"] .hero-bg-gradient{
+  background: radial-gradient(circle at 50% 40%, rgba(59, 130, 246, 0.10) 0%, rgba(37, 99, 235, 0.05) 30%, transparent 70%),
+              radial-gradient(circle at 80% 20%, rgba(96, 165, 250, 0.06) 0%, transparent 50%);
+}
+html[data-theme="light"] .scroll-progress{ box-shadow: 0 0 10px rgba(59,130,246,0.18); }

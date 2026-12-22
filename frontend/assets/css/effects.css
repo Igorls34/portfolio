@@ -1,0 +1,274 @@
+/* ==========================================
+   EFFECTS / MOTION (camada organizada)
+   - use este arquivo para novos efeitos visuais
+   - mantenha cores via variáveis (base.css)
+========================================== */
+
+/* Exemplo de utilitários (prontos para uso) */
+.fx-glow-blue {
+  box-shadow: 0 0 0 1px rgba(59,130,246,.18), 0 12px 30px rgba(59,130,246,.12);
+}
+
+.fx-hover-lift {
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.fx-hover-lift:hover {
+  transform: translateY(-4px);
+}
+
+.fx-soft-border {
+  border: 1px solid var(--border-color);
+  background: linear-gradient(180deg, var(--surface-soft-2), var(--surface-soft));
+}
+
+.fx-gradient-text {
+  background: var(--gradient-1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ------------------------------------------
+   Texto com brilho animado (shimmer)
+   Uso: <span class="fx-text-shimmer">Texto</span>
+   Sobre botão/fundo azul: fx-text-shimmer--white
+------------------------------------------ */
+.fx-text-shimmer {
+  background-image: linear-gradient(110deg,
+      var(--text-white) 32%,
+      #93c5fd 45%,
+      #60a5fa 50%,
+      #93c5fd 55%,
+      var(--text-white) 68%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  animation: fx-shimmer 3.2s linear infinite;
+}
+
+.fx-text-shimmer--white {
+  background-image: linear-gradient(110deg,
+      #ffffff 32%,
+      #bfdbfe 45%,
+      #93c5fd 50%,
+      #bfdbfe 55%,
+      #ffffff 68%);
+}
+
+@keyframes fx-shimmer {
+  0% { background-position: 200% center; }
+  100% { background-position: -20% center; }
+}
+
+/* Glow pulsante no texto */
+.fx-text-glow-pulse {
+  animation: fx-glow-pulse 2.8s ease-in-out infinite;
+}
+@keyframes fx-glow-pulse {
+  0%, 100% { text-shadow: 0 0 0 rgba(59,130,246,0); }
+  50% { text-shadow: 0 0 20px rgba(59,130,246,0.45), 0 0 42px rgba(59,130,246,0.18); }
+}
+
+/* Cursor de digitação (piscando) */
+.fx-blink-cursor::after {
+  content: '';
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 5px;
+  vertical-align: -0.12em;
+  border-radius: 1px;
+  background: var(--primary);
+  animation: fx-blink 1s step-end infinite;
+}
+@keyframes fx-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ------------------------------------------
+   Efeitos dinâmicos em imagens / frames
+------------------------------------------ */
+/* Flutuação suave */
+.fx-float { animation: fx-float 6s ease-in-out infinite; }
+.fx-float--slow { animation: fx-float 9s ease-in-out infinite; }
+@keyframes fx-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+/* Glow pulsante (anel de luz) */
+.fx-img-glow { animation: fx-img-glow 4s ease-in-out infinite; }
+@keyframes fx-img-glow {
+  0%, 100% { box-shadow: 0 0 0 rgba(59,130,246,0); }
+  50% { box-shadow: 0 0 26px rgba(59,130,246,0.38); }
+}
+
+/* Zoom + brilho no hover (imagens) */
+.fx-img-zoom {
+  transition: transform .5s cubic-bezier(.4,0,.2,1), filter .5s ease, box-shadow .5s ease;
+}
+.fx-img-zoom:hover {
+  transform: scale(1.04);
+  filter: brightness(1.06) saturate(1.06);
+}
+
+/* Inclinação 3D no hover */
+.fx-tilt {
+  transition: transform .5s ease, box-shadow .5s ease;
+  will-change: transform;
+}
+.fx-tilt:hover {
+  transform: perspective(700px) rotateX(2deg) rotateY(-5deg) translateY(-4px);
+}
+
+/* Certificados: zoom suave no hover */
+.cert-img { transition: transform .5s cubic-bezier(.4,0,.2,1), filter .5s ease; }
+.cert-card:hover .cert-img { transform: scale(1.06); filter: brightness(1.05); }
+
+/* ------------------------------------------
+   Componente de carregamento (spinner + skeleton)
+   Uso:
+     <div class="spinner" role="status" aria-label="Carregando"></div>
+     <div class="spinner spinner--sm"></div>
+     <span class="loading-inline"><span class="spinner spinner--sm"></span> Carregando...</span>
+     <div class="loading-overlay"><div class="spinner spinner--lg"></div></div>
+     <span class="skeleton skeleton--text skeleton--block"></span>
+------------------------------------------ */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--primary);
+  animation: fx-spin 0.8s linear infinite;
+  display: inline-block;
+  flex: 0 0 auto;
+}
+.spinner--sm { width: 20px; height: 20px; border-width: 2px; }
+.spinner--lg { width: 56px; height: 56px; border-width: 4px; }
+@keyframes fx-spin { to { transform: rotate(360deg); } }
+
+.loading-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: .95rem;
+}
+
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5,5,5,0.55);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+html[data-theme="light"] .loading-overlay { background: rgba(255,255,255,0.62); }
+
+.skeleton {
+  display: inline-block;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--surface-soft), var(--surface-soft-2), var(--surface-soft));
+  background-size: 200% 100%;
+  animation: fx-skeleton 1.4s ease-in-out infinite;
+}
+.skeleton--title { height: 28px; }
+.skeleton--block { display: block; }
+@keyframes fx-skeleton {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Respeita acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  .fx-hover-lift,
+  .fx-hover-lift:hover {
+    transition: none !important;
+    transform: none !important;
+  }
+  .fx-text-shimmer {
+    animation: none !important;
+    background-position: 0 center;
+  }
+  .fx-text-glow-pulse,
+  .fx-blink-cursor::after,
+  .fx-float,
+  .fx-float--slow,
+  .fx-img-glow {
+    animation: none !important;
+  }
+  .fx-tilt:hover,
+  .fx-img-zoom:hover {
+    transform: none !important;
+  }
+  .spinner,
+  .skeleton {
+    animation: none !important;
+  }
+}
+
+/* ------------------------------------------
+   Section dividers (interativos)
+------------------------------------------ */
+.section-divider {
+  position: relative;
+  height: 28px;
+  width: min(720px, 84%);
+  margin: 0 auto;
+}
+
+.section-divider::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  height: 2px;
+  transform: translate(-50%, -50%);
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+  transition: background 0.4s ease;
+}
+
+.section-divider::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  height: 2px;
+  transform: translate(-50%, -50%);
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--primary), var(--accent), transparent);
+  background-size: 220% 100%;
+  opacity: 0;
+  transition: opacity 0.4s ease, box-shadow 0.4s ease;
+}
+
+.section-divider:hover::before {
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
+}
+
+.section-divider:hover::after {
+  opacity: 1;
+  box-shadow: 0 0 16px rgba(59, 130, 246, 0.45);
+  animation: divider-shine 2.4s linear infinite;
+}
+
+@keyframes divider-shine {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-divider::after { animation: none !important; }
+}

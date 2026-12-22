@@ -1,0 +1,1431 @@
+{
+  "site": {
+    "hero": {
+      "greeting": "DISPONÍVEL PARA NOVOS PROJETOS",
+      "title": "Igor Laurindo · Desenvolvedor em Volta Redonda",
+      "tagline": "Tecnologia que trabalha por você.",
+      "tagline_highlight": "trabalha por você",
+      "description": "Crio sites, automações e inteligência artificial para empresas de Volta Redonda e região — tecnologia que economiza seu tempo e gera mais resultado, sem você precisar entender de código.",
+      "greeting_phrases": [
+        "DISPONÍVEL PARA NOVOS PROJETOS",
+        "SITES QUE VENDEM",
+        "AUTOMAÇÕES QUE ECONOMIZAM TEMPO",
+        "IA A FAVOR DO SEU NEGÓCIO",
+        "ATENDIMENTO 24H NO WHATSAPP"
+      ]
+    },
+    "about": {
+      "eyebrow": "Quem é o IgorDev?",
+      "title": "Focado em Resultados Reais",
+      "title_highlights": [
+        "Resultados",
+        "Reais"
+      ],
+      "paragraphs": [
+        "Prazer, sou o Igor. Sou de Volta Redonda (RJ) e ajudo empresas da região — de Barra Mansa a Resende e Angra — a ganhar tempo e vender mais: sites rápidos, tarefas automatizadas e IA no dia a dia do negócio.",
+        "Trabalho com Python, JavaScript e WordPress, criando de landing pages de alta conversão a automações que integram APIs, planilhas e bots de WhatsApp. Também aplico IA generativa e agentes para tarefas de ponta a ponta."
+      ],
+      "resume_url": "/static/resume/IgorLaurindoResumo.pdf"
+    },
+    "contact": {
+      "title": "Vamos conversar?",
+      "title_highlight": "conversar?",
+      "description": "Atendimento em Volta Redonda e região (presencial ou online). Conte o desafio em 1 minuto — eu te digo o caminho mais simples.",
+      "whatsapp_number": "5524998574876",
+      "whatsapp_display": "(24) 99857-4876"
+    },
+    "social": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Igorls34",
+        "icon": "fa-brands fa-github",
+        "track": "social_github"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/igor-laurindo-5135aa246/",
+        "icon": "fa-brands fa-linkedin-in",
+        "track": "social_linkedin"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/igor_devofc/",
+        "icon": "fa-brands fa-instagram",
+        "track": "social_instagram"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "icon": "fa-brands fa-html5",
+      "title": "Sites que vendem",
+      "description": "Páginas rápidas e responsivas que aparecem no Google e convertem visitante em cliente.",
+      "id": "web-dev"
+    },
+    {
+      "icon": "fa-brands fa-python",
+      "title": "Automação de tarefas",
+      "description": "Elimino trabalho repetitivo: planilhas, envios e processos rodando sozinhos.",
+      "id": "automacao"
+    },
+    {
+      "icon": "fa-brands fa-whatsapp",
+      "title": "Atendimento automático no WhatsApp",
+      "description": "Seu cliente é respondido em segundos, 24h por dia, sem depender de você.",
+      "id": "chatbots"
+    },
+    {
+      "icon": "fa-solid fa-cloud",
+      "title": "Sistemas que conversam entre si",
+      "description": "Conecto ferramentas e APIs (Google Cloud, Gemini) para tudo funcionar junto.",
+      "id": "apis-cloud"
+    },
+    {
+      "icon": "fa-solid fa-brain",
+      "title": "IA a favor do seu negócio",
+      "description": "Aplico inteligência artificial para gerar conteúdo, atender e decidir com dados.",
+      "id": "inteligencia-artificial"
+    },
+    {
+      "icon": "fa-solid fa-chart-line",
+      "title": "Decisão com dados",
+      "description": "Transformo números em gráficos e insights claros para você decidir melhor.",
+      "id": "analise-de-dados"
+    },
+    {
+      "icon": "fa-solid fa-robot",
+      "title": "Agentes que trabalham por você",
+      "description": "Agentes de IA executam tarefas completas, do início ao fim, com supervisão.",
+      "id": "ia-agentica"
+    },
+    {
+      "icon": "fa-solid fa-layer-group",
+      "title": "Da tela ao servidor",
+      "description": "Cuido da interface e da parte de trás, entregando o sistema completo e funcionando.",
+      "id": "front-back-end"
+    }
+  ],
+  "projects": [
+    {
+      "id": "ecommerce_platform",
+      "icon": "fa-solid fa-cart-shopping",
+      "title": "E-commerce White Label",
+      "description": "Plataforma completa de e-commerce com loja online, painel administrativo e API para catálogo, pedidos e pagamentos (incluindo PIX).",
+      "techs": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "MySQL",
+        "PIX"
+      ],
+      "links": [
+        {
+          "label": "Ver Projeto",
+          "href": "https://github.com/Igorls34/ecommerce-platform",
+          "track": "repo_ecommerce_platform"
+        }
+      ],
+      "category": "E-commerce"
+    },
+    {
+      "id": "whatsapp-ai-agent-engine",
+      "icon": "fa-solid fa-microchip",
+      "title": "WhatsApp AI Agent — Engine (API)",
+      "description": "Motor de IA (API) do WhatsApp AI Agent, com arquitetura plugável por provider para facilitar troca e evolução do modelo.",
+      "techs": [
+        "JavaScript",
+        "Node.js",
+        "API",
+        "IA"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/whatsapp-ai-agent-engine",
+          "track": "repo_whatsapp_ai_agent_engine"
+        }
+      ],
+      "category": "WhatsApp & Chatbots"
+    },
+    {
+      "id": "whatsapp-ai-frontend",
+      "icon": "fa-solid fa-window-maximize",
+      "title": "WhatsApp AI Agent — Frontend",
+      "description": "Interface web estática do WhatsApp AI Agent, com telas de chat e administração para operação do assistente.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "UI"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/whatsapp-ai-frontend",
+          "track": "repo_whatsapp_ai_frontend"
+        }
+      ],
+      "category": "WhatsApp & Chatbots"
+    },
+    {
+      "id": "waha_calendar",
+      "icon": "fa-solid fa-robot",
+      "title": "WhatsApp Auto-Bot (Agendamentos)",
+      "description": "Automação para agendamentos via WhatsApp com integração ao Google Calendar, reduzindo trabalho manual no atendimento.",
+      "techs": [
+        "Python",
+        "Flask",
+        "WhatsApp API",
+        "Google Calendar"
+      ],
+      "links": [
+        {
+          "label": "Código",
+          "href": "https://github.com/Igorls34/bot-waha-google-calendar",
+          "track": "repo_waha_calendar"
+        }
+      ],
+      "category": "WhatsApp & Chatbots"
+    },
+    {
+      "id": "bot-whatsapp",
+      "icon": "fa-brands fa-whatsapp",
+      "title": "Bot WhatsApp",
+      "description": "Bot para WhatsApp com fluxos automatizados de atendimento e respostas, criado para estudos e aplicações práticas.",
+      "techs": [
+        "JavaScript",
+        "WhatsApp",
+        "Automação"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/bot-whatsapp",
+          "track": "repo_bot_whatsapp"
+        }
+      ],
+      "category": "WhatsApp & Chatbots"
+    },
+    {
+      "id": "churn_prediction",
+      "icon": "fa-solid fa-chart-line",
+      "title": "Previsão de Churn (Telecom)",
+      "description": "Projeto de machine learning para identificar clientes com risco de cancelamento e apoiar ações de retenção com base em dados.",
+      "techs": [
+        "Python",
+        "Pandas",
+        "Scikit-learn",
+        "XGBoost",
+        "FastAPI"
+      ],
+      "links": [
+        {
+          "label": "Ver Projeto",
+          "href": "https://github.com/Igorls34/churn-prediction",
+          "track": "repo_churn_prediction"
+        }
+      ],
+      "category": "Dados & ML"
+    },
+    {
+      "id": "desafio_extracao_insights_dio",
+      "icon": "fa-solid fa-magnifying-glass-chart",
+      "title": "Extração de Insights (DIO)",
+      "description": "Desafio da DIO focado em análise de dados e extração de insights a partir de informações estruturadas.",
+      "techs": [
+        "Análise de Dados",
+        "Python",
+        "DIO"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/desafio_extracao_insights_dio",
+          "track": "repo_desafio_extracao_insights_dio"
+        }
+      ],
+      "category": "Dados & ML"
+    },
+    {
+      "id": "portfolio-igordev-ofc",
+      "icon": "fa-solid fa-briefcase",
+      "title": "Portfólio IgorDev (Site)",
+      "description": "Versão do meu portfólio pessoal com foco em apresentação profissional, projetos, certificados e contato.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/portfolio-igordev-ofc",
+          "track": "repo_portfolio_igordev_ofc"
+        }
+      ],
+      "category": "Sites & Landing Pages"
+    },
+    {
+      "id": "portfolio-admin",
+      "icon": "fa-solid fa-table-columns",
+      "title": "Portfolio Admin (Frontend)",
+      "description": "Painel administrativo (SPA) para gerenciar conteúdo do portfólio, com interface simples para edição e organização.",
+      "techs": [
+        "JavaScript",
+        "SPA",
+        "Admin Panel"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/portfolio-admin",
+          "track": "repo_portfolio_admin"
+        }
+      ],
+      "category": "Painel & Backend"
+    },
+    {
+      "id": "portfolio-admin-api",
+      "icon": "fa-solid fa-server",
+      "title": "Portfolio Admin API (Backend)",
+      "description": "API em FastAPI para administração do portfólio, com persistência em SQLite e estrutura pronta para CRUD de conteúdo.",
+      "techs": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "REST API"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/portfolio-admin-api",
+          "track": "repo_portfolio_admin_api"
+        }
+      ],
+      "category": "Painel & Backend"
+    },
+    {
+      "id": "gerador-de-apostila",
+      "icon": "fa-solid fa-file-lines",
+      "title": "Gerador de Apostila",
+      "description": "Ferramenta em Python para gerar apostilas/material didático de forma automatizada, agilizando a produção de conteúdo.",
+      "techs": [
+        "Python",
+        "Automação",
+        "Geração de documentos"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/gerador-de-apostila",
+          "track": "repo_gerador_de_apostila"
+        }
+      ],
+      "category": "Automação"
+    },
+    {
+      "id": "rapido_seguro",
+      "icon": "fa-brands fa-wordpress",
+      "title": "Rápido & Seguro",
+      "description": "Landing page para empresa de logística, com foco em apresentação clara dos serviços, performance e conversão de contatos.",
+      "techs": [
+        "WordPress",
+        "Gutenberg",
+        "Astra",
+        "SEO"
+      ],
+      "links": [
+        {
+          "label": "Ver Case",
+          "href": "https://github.com/Igorls34/rapido-seguro",
+          "track": "repo_rapido_seguro"
+        }
+      ],
+      "category": "Sites & Landing Pages"
+    },
+    {
+      "id": "portifolio-amplifica-conteudo",
+      "icon": "fa-solid fa-bullhorn",
+      "title": "Portfólio Amplifica Conteúdo",
+      "description": "Página de portfólio criada para apresentação de conteúdos/serviços, com layout visual e foco em comunicação.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Landing Page"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/portifolio-amplifica-conteudo",
+          "track": "repo_portifolio_amplifica_conteudo"
+        }
+      ],
+      "category": "Sites & Landing Pages"
+    },
+    {
+      "id": "demonstrativo-limpservicevr",
+      "icon": "fa-solid fa-broom",
+      "title": "Demonstrativo LimpServiceVR",
+      "description": "Site demonstrativo para apresentação de serviços, com layout institucional e foco em presença digital.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Site institucional"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/demonstrativo-limpservicevr",
+          "track": "repo_demonstrativo_limpservicevr"
+        }
+      ],
+      "category": "Sites & Landing Pages"
+    },
+    {
+      "id": "planilha-controle-gastos",
+      "icon": "fa-solid fa-wallet",
+      "title": "Planilha de Controle de Gastos",
+      "description": "Aplicação web simples para controle de despesas, com interface prática para organizar e acompanhar gastos.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/planilha-controle-gastos",
+          "track": "repo_planilha_controle_gastos"
+        }
+      ],
+      "category": "Sites & Landing Pages"
+    },
+    {
+      "id": "backup_extensao",
+      "icon": "fa-solid fa-folder-tree",
+      "title": "Extensão: Navegação Otimizada",
+      "description": "Extensão para navegador que agiliza o acesso a pastas e servidores de rede em ambientes escolares/corporativos.",
+      "techs": [
+        "JavaScript",
+        "Chrome Extension API",
+        "Produtividade"
+      ],
+      "links": [
+        {
+          "label": "Ver Código",
+          "href": "https://github.com/Igorls34/extensao-arquivos-backup",
+          "track": "repo_backup_extensao"
+        }
+      ],
+      "category": "Automação"
+    },
+    {
+      "id": "guarda-arquivos-lab",
+      "icon": "fa-solid fa-box-archive",
+      "title": "Guarda Arquivos Lab",
+      "description": "Projeto laboratorial em Python para organização/guarda de arquivos, explorando automação e manipulação de arquivos.",
+      "techs": [
+        "Python",
+        "Automação",
+        "Arquivos"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/guarda-arquivos-lab",
+          "track": "repo_guarda_arquivos_lab"
+        }
+      ],
+      "category": "Automação"
+    },
+    {
+      "id": "meusarquivos",
+      "icon": "fa-solid fa-folder-open",
+      "title": "Meus Arquivos",
+      "description": "Repositório de estudos e organização de arquivos/pastas, usado como base de experimentos e aprendizado.",
+      "techs": [
+        "Organização",
+        "Estudos"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/meusarquivos",
+          "track": "repo_meusarquivos"
+        }
+      ],
+      "category": "Estudos & Forks"
+    },
+    {
+      "id": "pentest-lab-dio",
+      "icon": "fa-solid fa-shield-halved",
+      "title": "Pentest Lab (DIO)",
+      "description": "Laboratório de pentest com reconhecimento (Nmap), testes de força bruta (Medusa) e exploração controlada em ambiente de estudo.",
+      "techs": [
+        "Cibersegurança",
+        "Nmap",
+        "Medusa",
+        "Linux",
+        "Shell"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/pentest-lab-dio",
+          "track": "repo_pentest_lab_dio"
+        }
+      ],
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "simulacao_malwares_dio",
+      "icon": "fa-solid fa-bug-slash",
+      "title": "Simulação de Malwares (DIO)",
+      "description": "Projeto educacional da DIO para simular comportamentos de malwares em ambiente controlado, com foco em aprendizado de defesa.",
+      "techs": [
+        "Python",
+        "Cibersegurança",
+        "Estudo controlado"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/Simulacao_Malwares_dio",
+          "track": "repo_simulacao_malwares_dio"
+        }
+      ],
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "dio-agent-cybersecurity",
+      "icon": "fa-solid fa-user-shield",
+      "title": "DIO Agent Cybersecurity (Estudo)",
+      "description": "Agente de IA para apoio aos estudos (base DIO), com customizações voltadas a cibersegurança e prática de prompts/skills.",
+      "techs": [
+        "IA",
+        "Prompt Engineering",
+        "Cibersegurança"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/dio-agent-cybersecurity",
+          "track": "repo_dio_agent_cybersecurity"
+        }
+      ],
+      "category": "Agentes & IA"
+    },
+    {
+      "id": "dio-java",
+      "icon": "fa-brands fa-java",
+      "title": "DIO Java — Exercícios e Desafios",
+      "description": "Repositório de exercícios e desafios do bootcamp Java (DIO), com menu dinâmico usando Java Reflection.",
+      "techs": [
+        "Java",
+        "POO",
+        "Reflection",
+        "Bootcamp DIO"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/dio-java",
+          "track": "repo_dio_java"
+        }
+      ],
+      "category": "Painel & Backend"
+    },
+    {
+      "id": "projeto-cloud-gs",
+      "icon": "fa-solid fa-cloud",
+      "title": "Projeto Cloud (GS)",
+      "description": "Projeto acadêmico voltado a cloud computing, com aplicação de conceitos de infraestrutura e serviços em nuvem.",
+      "techs": [
+        "Cloud",
+        "Infraestrutura",
+        "Projeto acadêmico"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/projeto-cloud-gs",
+          "track": "repo_projeto_cloud_gs"
+        }
+      ],
+      "category": "Cloud & Infra"
+    },
+    {
+      "id": "rpg-terminal",
+      "icon": "fa-solid fa-dungeon",
+      "title": "RPG no Terminal",
+      "description": "Jogo de RPG em terminal desenvolvido em Python, com lógica de personagens, combate e progressão em modo texto.",
+      "techs": [
+        "Python",
+        "Lógica de programação",
+        "CLI"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/rpg-terminal",
+          "track": "repo_rpg_terminal"
+        }
+      ],
+      "category": "CLI & Jogos"
+    },
+    {
+      "id": "batalha-naval-terminal",
+      "icon": "fa-solid fa-ship",
+      "title": "Batalha Naval no Terminal",
+      "description": "Implementação do clássico Batalha Naval em Python para terminal, focada em lógica, matrizes e interação por CLI.",
+      "techs": [
+        "Python",
+        "Lógica de programação",
+        "CLI"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/batalha-naval-terminal",
+          "track": "repo_batalha_naval_terminal"
+        }
+      ],
+      "category": "CLI & Jogos"
+    },
+    {
+      "id": "blackjack-terminal",
+      "icon": "fa-solid fa-diamond",
+      "title": "Blackjack no Terminal",
+      "description": "Jogo de Blackjack (21) em Python no terminal, com regras do jogo, controle de rodadas e interação via linha de comando.",
+      "techs": [
+        "Python",
+        "Lógica de programação",
+        "CLI"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/blackjack-terminal",
+          "track": "repo_blackjack_terminal"
+        }
+      ],
+      "category": "CLI & Jogos"
+    },
+    {
+      "id": "blackjack_terminal",
+      "icon": "fa-solid fa-diamond",
+      "title": "Blackjack no Terminal (Variante)",
+      "description": "Outra versão do Blackjack em Python para terminal, usada para praticar lógica, estruturação e regras do jogo.",
+      "techs": [
+        "Python",
+        "Lógica de programação",
+        "CLI"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/blackjack_terminal",
+          "track": "repo_blackjack_terminal"
+        }
+      ],
+      "category": "CLI & Jogos"
+    },
+    {
+      "id": "typebot-igor",
+      "icon": "fa-solid fa-comments",
+      "title": "Typebot (Customização/Estudo)",
+      "description": "Fork de estudo do Typebot para entender a estrutura de um construtor de chatbots e testar customizações.",
+      "techs": [
+        "Chatbot",
+        "No-code",
+        "Estudo",
+        "Fork"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/typebot-igor",
+          "track": "repo_typebot_igor"
+        },
+        {
+          "label": "Abrir demo",
+          "href": "https://typebot.io",
+          "track": "demo_typebot_igor"
+        }
+      ],
+      "category": "Agentes & IA"
+    },
+    {
+      "id": "vibe-coder-agent",
+      "icon": "fa-solid fa-robot",
+      "title": "Vibe Coder Agent (Estudo)",
+      "description": "Fork de estudo de um agente de IA voltado a vibe coding, usado para explorar fluxos e automações com agentes.",
+      "techs": [
+        "IA",
+        "Agentes",
+        "Estudo",
+        "Fork"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/vibe-coder-agent",
+          "track": "repo_vibe_coder_agent"
+        }
+      ],
+      "category": "Agentes & IA"
+    },
+    {
+      "id": "al-folio",
+      "icon": "fa-solid fa-graduation-cap",
+      "title": "al-folio (Fork/Estudo)",
+      "description": "Fork de estudo do tema Jekyll al-folio, utilizado para explorar estrutura de site/portfólio acadêmico.",
+      "techs": [
+        "Jekyll",
+        "Tema",
+        "Estudo",
+        "Fork"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/al-folio",
+          "track": "repo_al_folio"
+        },
+        {
+          "label": "Abrir demo",
+          "href": "https://alshedivat.github.io/al-folio/",
+          "track": "demo_al_folio"
+        }
+      ],
+      "category": "Estudos & Forks"
+    },
+    {
+      "id": "layout_calendar",
+      "icon": "fa-solid fa-calendar-days",
+      "title": "Layout Calendar (Estudo)",
+      "description": "Exercício de front-end para reproduzir um layout de calendário, praticando HTML/CSS e fidelidade visual.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Layout",
+        "Estudo"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/layout_calendar",
+          "track": "repo_layout_calendar"
+        }
+      ],
+      "category": "UI / Layouts"
+    },
+    {
+      "id": "layout_product-cards",
+      "icon": "fa-solid fa-table-cells-large",
+      "title": "Layout Product Cards (Estudo)",
+      "description": "Exercício de front-end para construção de cards de produto, com foco em componentização visual e CSS.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Layout"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/layout_product-cards",
+          "track": "repo_layout_product_cards"
+        }
+      ],
+      "category": "UI / Layouts"
+    },
+    {
+      "id": "layout_search-bar-airbnb",
+      "icon": "fa-solid fa-magnifying-glass",
+      "title": "Layout Search Bar Airbnb (Estudo)",
+      "description": "Exercício de front-end reproduzindo uma barra de busca no estilo Airbnb, com foco em alinhamento e UI.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Layout",
+        "Estudo"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/layout_search-bar-airbnb",
+          "track": "repo_layout_search_bar_airbnb"
+        }
+      ],
+      "category": "UI / Layouts"
+    },
+    {
+      "id": "layout_stars",
+      "icon": "fa-solid fa-star",
+      "title": "Layout Stars (Estudo)",
+      "description": "Exercício de front-end para criar componente de avaliação por estrelas, praticando CSS e estados visuais.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Componente UI",
+        "Estudo"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/layout_stars",
+          "track": "repo_layout_stars"
+        }
+      ],
+      "category": "UI / Layouts"
+    },
+    {
+      "id": "layout_moyo-header",
+      "icon": "fa-solid fa-bars",
+      "title": "Layout Moyo Header (Estudo)",
+      "description": "Exercício de front-end para reproduzir um header responsivo, praticando estrutura HTML e estilização CSS.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Layout",
+        "Estudo"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/layout_moyo-header",
+          "track": "repo_layout_moyo_header"
+        }
+      ],
+      "category": "UI / Layouts"
+    },
+    {
+      "id": "layout_hello-world",
+      "icon": "fa-solid fa-code",
+      "title": "Layout Hello World (Estudo)",
+      "description": "Exercício inicial de front-end para praticar estrutura básica de HTML e fluxo de versionamento.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "Básico",
+        "Estudo"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/layout_hello-world",
+          "track": "repo_layout_hello_world"
+        }
+      ],
+      "category": "UI / Layouts"
+    },
+    {
+      "id": "teste-mate",
+      "icon": "fa-solid fa-vial",
+      "title": "Teste Mate (Estudo)",
+      "description": "Repositório de teste/prática para validação de ambiente e exercícios iniciais.",
+      "techs": [
+        "Estudos",
+        "Prática"
+      ],
+      "links": [
+        {
+          "label": "Ver no GitHub",
+          "href": "https://github.com/Igorls34/teste-mate",
+          "track": "repo_teste_mate"
+        }
+      ],
+      "category": "Estudos & Forks"
+    },
+    {
+      "id": "calistenia_notebooklm",
+      "icon": "fa-solid fa-dumbbell",
+      "title": "Guia de Calistenia com IA (NotebookLM)",
+      "description": "Base de conhecimento organizada no NotebookLM para consultar referências sobre calistenia, força, periodização e nutrição.",
+      "techs": [
+        "NotebookLM",
+        "Curadoria de conteúdo",
+        "Engenharia de prompts"
+      ],
+      "links": [
+        {
+          "label": "Ver Projeto",
+          "href": "https://github.com/Igorls34/mini-guia-calistenia-notebooklm",
+          "track": "repo_calistenia_notebooklm"
+        },
+        {
+          "label": "Abrir NotebookLM",
+          "href": "https://notebooklm.google.com/notebook/ae09828b-b1b3-4acc-9c2a-1848e71c7639",
+          "track": "notebook_calistenia_notebooklm"
+        }
+      ],
+      "category": "Agentes & IA"
+    },
+    {
+      "id": "whatsapp_ai_agent",
+      "icon": "fa-brands fa-whatsapp",
+      "title": "WhatsApp AI Agent",
+      "description": "Assistente virtual com IA local que atende clientes, agenda reuniões e mantém memória entre conversas, com painel admin e chat web.",
+      "techs": [
+        "Node.js",
+        "JavaScript",
+        "Baileys",
+        "SQLite",
+        "IA local"
+      ],
+      "links": [
+        {
+          "label": "Ver Projeto",
+          "href": "https://github.com/Igorls34/whatsapp-ai-agent",
+          "track": "repo_whatsapp_ai_agent"
+        }
+      ],
+      "category": "WhatsApp & Chatbots"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "uq2frq6b",
+      "image": "certificados_webp/UQ2FRQ6B_pagina_001.webp",
+      "name": "Bootcamp Bradesco - GenAI, Dados & Cyber",
+      "issuer": "Bradesco / DIO",
+      "year": "2026",
+      "credential_id": "UQ2FRQ6B",
+      "description": "Bootcamp com trilha prática em IA generativa, dados e cibersegurança, reunindo fundamentos e projetos aplicados.",
+      "pdf_url": "/static/certificados/UQ2FRQ6B.pdf",
+      "category": "Bootcamp & Projetos"
+    },
+    {
+      "id": "g36ek2tk",
+      "image": "certificados_webp/G36EK2TK_pagina_001.webp",
+      "name": "Boas-vindas ao Bootcamp Bradesco - GenAI, Dados & Cyber",
+      "issuer": "Bradesco / DIO",
+      "year": "2026",
+      "credential_id": "G36EK2TK",
+      "description": "Certificação de ingresso no bootcamp Bradesco/DIO com foco em GenAI, dados e cyber.",
+      "pdf_url": "/static/certificados/G36EK2TK.pdf",
+      "category": "Bootcamp & Projetos"
+    },
+    {
+      "id": "ngrjkeqy",
+      "image": "certificados_webp/NGRJKEQY_pagina_001.webp",
+      "name": "Projeto Final: IA e Cibersegurança para Assistentes Virtuais no Mercado Financeiro",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "NGRJKEQY",
+      "description": "Projeto final aplicando IA e cibersegurança no contexto de assistentes virtuais para o mercado financeiro.",
+      "pdf_url": "/static/certificados/NGRJKEQY.pdf",
+      "category": "Bootcamp & Projetos"
+    },
+    {
+      "id": "1wk6wmo4",
+      "image": "certificados_webp/1WK6WMO4_pagina_001.webp",
+      "name": "Tendências em IA e Cibersegurança Aplicadas ao Mercado Financeiro - Projeto Final",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "1WK6WMO4",
+      "description": "Projeto sobre tendências de IA e cibersegurança aplicadas a cenários reais do setor financeiro.",
+      "pdf_url": "/static/certificados/1WK6WMO4.pdf",
+      "category": "Bootcamp & Projetos"
+    },
+    {
+      "id": "ymvfvaic",
+      "image": "certificados_webp/YMVFVAIC_pagina_001.webp",
+      "name": "Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "YMVFVAIC",
+      "description": "Visão geral da IA moderna, cobrindo machine learning, LLMs, IA generativa e agentes.",
+      "pdf_url": "/static/certificados/YMVFVAIC.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "iegbio5i",
+      "image": "certificados_webp/IEGBIO5I_pagina_001.webp",
+      "name": "IA Generativa: Fundamentos, Prompting e Aplicações",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "IEGBIO5I",
+      "description": "Fundamentos de IA generativa, técnicas de prompting e aplicações práticas.",
+      "pdf_url": "/static/certificados/IEGBIO5I.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "k4v5es2x",
+      "image": "certificados_webp/K4V5ES2X_pagina_001.webp",
+      "name": "IA Generativa: Fundamentos, Prompting e Aplicações (Certificação)",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "K4V5ES2X",
+      "description": "Certificação complementar sobre fundamentos de IA generativa, prompting e casos de uso.",
+      "pdf_url": "/static/certificados/K4V5ES2X.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "fn9dsjd6",
+      "image": "certificados_webp/FN9DSJD6_pagina_001.webp",
+      "name": "Técnicas de Engenharia de Prompt",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "FN9DSJD6",
+      "description": "Técnicas para criar prompts mais claros e eficazes em aplicações com IA.",
+      "pdf_url": "/static/certificados/FN9DSJD6.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "zjw06bgt",
+      "image": "certificados_webp/ZJW06BGT_pagina_001.webp",
+      "name": "Introdução à Engenharia de Prompts",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "ZJW06BGT",
+      "description": "Introdução aos conceitos e boas práticas de engenharia de prompts.",
+      "pdf_url": "/static/certificados/ZJW06BGT.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "rwr9jrkt",
+      "image": "certificados_webp/RWR9JRKT_pagina_001.webp",
+      "name": "Fundamentos de Modelos de Linguagem de Grande Escala (LLMs)",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "RWR9JRKT",
+      "description": "Conceitos base sobre LLMs, funcionamento e aplicações.",
+      "pdf_url": "/static/certificados/RWR9JRKT.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "frr8dm1i",
+      "image": "certificados_webp/FRR8DM1I_pagina_001.webp",
+      "name": "Construa seu Assistente Virtual com Inteligência Artificial",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "FRR8DM1I",
+      "description": "Criação de assistente virtual com IA, abordando estrutura e fluxo de interação.",
+      "pdf_url": "/static/certificados/FRR8DM1I.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "z21r5z2g",
+      "image": "certificados_webp/Z21R5Z2G_pagina_001.webp",
+      "name": "Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "Z21R5Z2G",
+      "description": "Uso do NotebookLM para organizar fontes e apoiar estudos/pesquisas com IA.",
+      "pdf_url": "/static/certificados/Z21R5Z2G.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "8xcqxuap",
+      "image": "certificados_webp/8XCQXUAP_pagina_001.webp",
+      "name": "Trabalhando com Microsoft Copilot",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "8XCQXUAP",
+      "description": "Aplicação do Microsoft Copilot para produtividade e apoio em tarefas do dia a dia.",
+      "pdf_url": "/static/certificados/8XCQXUAP.pdf",
+      "category": "IA & GenAI"
+    },
+    {
+      "id": "0h2ll5ge",
+      "image": "certificados_webp/0H2LL5GE_pagina_001.webp",
+      "name": "Fundamentos de Dados: Excel, SQL e Business Intelligence",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "0H2LL5GE",
+      "description": "Base de análise de dados com Excel, SQL e conceitos de BI.",
+      "pdf_url": "/static/certificados/0H2LL5GE.pdf",
+      "category": "Dados & BI"
+    },
+    {
+      "id": "cjc9vneo",
+      "image": "certificados_webp/CJC9VNEO_pagina_001.webp",
+      "name": "Introdução ao Excel 365",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "CJC9VNEO",
+      "description": "Fundamentos do Excel 365 para organização e análise de dados.",
+      "pdf_url": "/static/certificados/CJC9VNEO.pdf",
+      "category": "Dados & BI"
+    },
+    {
+      "id": "rqurpjaj",
+      "image": "certificados_webp/RQURPJAJ_pagina_001.webp",
+      "name": "Criando um Processo de ETL com Excel e Power Query",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "RQURPJAJ",
+      "description": "Construção de processo ETL com Excel e Power Query para tratamento e preparação de dados.",
+      "pdf_url": "/static/certificados/RQURPJAJ.pdf",
+      "category": "Dados & BI"
+    },
+    {
+      "id": "vzwjryhw",
+      "image": "certificados_webp/VZWJRYHW_pagina_001.webp",
+      "name": "Utilizando Microsoft Copilot para Escrever Consultas SQL",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "VZWJRYHW",
+      "description": "Uso de Copilot para apoiar escrita e entendimento de consultas SQL.",
+      "pdf_url": "/static/certificados/VZWJRYHW.pdf",
+      "category": "Dados & BI"
+    },
+    {
+      "id": "tqsojb5v",
+      "image": "certificados_webp/TQSOJB5V_pagina_001.webp",
+      "name": "Introdução a Banco de Dados Relacionais",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "TQSOJB5V",
+      "description": "Conceitos iniciais de bancos relacionais, tabelas e consultas.",
+      "pdf_url": "/static/certificados/TQSOJB5V.pdf",
+      "category": "Dados & BI"
+    },
+    {
+      "id": "hhj5cmjn",
+      "image": "certificados_webp/HHJ5CMJN_pagina_001.webp",
+      "name": "Processamento e Limpeza de Dados em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "HHJ5CMJN",
+      "description": "Técnicas de limpeza e preparação de dados com Python.",
+      "pdf_url": "/static/certificados/HHJ5CMJN.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "ylmqikde",
+      "image": "certificados_webp/YLMQIKDE_pagina_001.webp",
+      "name": "Visualização Avançada de Dados com Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "YLMQIKDE",
+      "description": "Criação de visualizações para comunicar insights de dados com Python.",
+      "pdf_url": "/static/certificados/YLMQIKDE.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "5feenhcf",
+      "image": "certificados_webp/5FEENHCF_pagina_001.webp",
+      "name": "Bibliotecas Essenciais de Python para Análise de Dados",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "5FEENHCF",
+      "description": "Uso de bibliotecas essenciais do ecossistema Python para análise de dados.",
+      "pdf_url": "/static/certificados/5FEENHCF.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "faqb4v4k",
+      "image": "certificados_webp/FAQB4V4K_pagina_001.webp",
+      "name": "Análise de Dados com Python: Da Preparação à Aplicação com Segurança",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "FAQB4V4K",
+      "description": "Fluxo de análise de dados em Python, da preparação à aplicação com boas práticas.",
+      "pdf_url": "/static/certificados/FAQB4V4K.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "dbb8i7k8",
+      "image": "certificados_webp/DBB8I7K8_pagina_001.webp",
+      "name": "Detecção de Anomalias em Transações em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "DBB8I7K8",
+      "description": "Aplicação de Python para identificar anomalias em transações.",
+      "pdf_url": "/static/certificados/DBB8I7K8.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "lyh09aoh",
+      "image": "certificados_webp/LYH09AOH_pagina_001.webp",
+      "name": "Extraindo Insights do Feedback de Clientes Bancários",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "LYH09AOH",
+      "description": "Análise de feedback de clientes para extração de insights de negócio.",
+      "pdf_url": "/static/certificados/LYH09AOH.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "wxx4nrjl",
+      "image": "certificados_webp/WXX4NRJL_pagina_001.webp",
+      "name": "Extraindo Insights do Feedback de Clientes Bancários (Certificação)",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "WXX4NRJL",
+      "description": "Certificação complementar focada em análise e insights a partir de feedbacks bancários.",
+      "pdf_url": "/static/certificados/WXX4NRJL.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "arwbxmxs",
+      "image": "certificados_webp/ARWBXMXS_pagina_001.webp",
+      "name": "Automação de Processos e Análises com Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "ARWBXMXS",
+      "description": "Automação de rotinas e análises usando Python.",
+      "pdf_url": "/static/certificados/ARWBXMXS.pdf",
+      "category": "Dados & ML (Python)"
+    },
+    {
+      "id": "89v7s6yy",
+      "image": "certificados_webp/89V7S6YY_pagina_001.webp",
+      "name": "Introdução ao Python: Primeiros Passos e Fundamentos",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "89V7S6YY",
+      "description": "Primeiros passos com Python e fundamentos da linguagem.",
+      "pdf_url": "/static/certificados/89V7S6YY.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "am7mwb76",
+      "image": "certificados_webp/AM7MWB76_pagina_001.webp",
+      "name": "Ambiente de Desenvolvimento e Primeiros Passos com Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "AM7MWB76",
+      "description": "Configuração de ambiente e primeiros passos práticos em Python.",
+      "pdf_url": "/static/certificados/AM7MWB76.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "dqxszkye",
+      "image": "certificados_webp/DQXSZKYE_pagina_001.webp",
+      "name": "Conhecendo a Linguagem de Programação Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "DQXSZKYE",
+      "description": "Base da sintaxe e dos conceitos principais da linguagem Python.",
+      "pdf_url": "/static/certificados/DQXSZKYE.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "qkzw7xst",
+      "image": "certificados_webp/QKZW7XST_pagina_001.webp",
+      "name": "Tipos de Operadores com Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "QKZW7XST",
+      "description": "Uso de operadores aritméticos, lógicos e de comparação em Python.",
+      "pdf_url": "/static/certificados/QKZW7XST.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "vvymdvr9",
+      "image": "certificados_webp/VVYMDVR9_pagina_001.webp",
+      "name": "Estruturas Condicionais e de Repetição em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "VVYMDVR9",
+      "description": "Controle de fluxo com condicionais e laços de repetição em Python.",
+      "pdf_url": "/static/certificados/VVYMDVR9.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "2zvsrxao",
+      "image": "certificados_webp/2ZVSRXAO_pagina_001.webp",
+      "name": "Manipulando Strings com Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "2ZVSRXAO",
+      "description": "Manipulação e formatação de textos/strings em Python.",
+      "pdf_url": "/static/certificados/2ZVSRXAO.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "deqijhn0",
+      "image": "certificados_webp/DEQIJHN0_pagina_001.webp",
+      "name": "Trabalhando com Listas em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "DEQIJHN0",
+      "description": "Criação e manipulação de listas em Python.",
+      "pdf_url": "/static/certificados/DEQIJHN0.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "h8qyuxkl",
+      "image": "certificados_webp/H8QYUXKL_pagina_001.webp",
+      "name": "Conhecendo Tuplas em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "H8QYUXKL",
+      "description": "Uso de tuplas e suas características na linguagem Python.",
+      "pdf_url": "/static/certificados/H8QYUXKL.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "x2a7s2xs",
+      "image": "certificados_webp/X2A7S2XS_pagina_001.webp",
+      "name": "Explorando Conjuntos em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "X2A7S2XS",
+      "description": "Operações com conjuntos (sets) em Python.",
+      "pdf_url": "/static/certificados/X2A7S2XS.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "w5lfvyo8",
+      "image": "certificados_webp/W5LFVYO8_pagina_001.webp",
+      "name": "Aprendendo a Utilizar Dicionários em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "W5LFVYO8",
+      "description": "Uso de dicionários para estruturar e acessar dados em Python.",
+      "pdf_url": "/static/certificados/W5LFVYO8.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "m5n4mzgn",
+      "image": "certificados_webp/M5N4MZGN_pagina_001.webp",
+      "name": "Dominando Funções em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "M5N4MZGN",
+      "description": "Criação e uso de funções para organizar código em Python.",
+      "pdf_url": "/static/certificados/M5N4MZGN.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "fhm4tybf",
+      "image": "certificados_webp/FHM4TYBF_pagina_001.webp",
+      "name": "Estruturas em Python: Dados, Coleções e Funções",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "FHM4TYBF",
+      "description": "Consolidação de estruturas de dados, coleções e funções em Python.",
+      "pdf_url": "/static/certificados/FHM4TYBF.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "ccvsgnsb",
+      "image": "certificados_webp/CCVSGNSB_pagina_001.webp",
+      "name": "Trabalhando com Arquivos e Dados Externos em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "CCVSGNSB",
+      "description": "Leitura e escrita de arquivos e integração com dados externos em Python.",
+      "pdf_url": "/static/certificados/CCVSGNSB.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "suff4tiw",
+      "image": "certificados_webp/SUFF4TIW_pagina_001.webp",
+      "name": "Tratamento de Exceções e Depuração de Código em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "SUFF4TIW",
+      "description": "Tratamento de erros e depuração para código Python mais robusto.",
+      "pdf_url": "/static/certificados/SUFF4TIW.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "bxyr8dic",
+      "image": "certificados_webp/BXYR8DIC_pagina_001.webp",
+      "name": "Boas Práticas, Testes e Otimização de Código em Python",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "BXYR8DIC",
+      "description": "Boas práticas, testes e melhorias de qualidade/performance em Python.",
+      "pdf_url": "/static/certificados/BXYR8DIC.pdf",
+      "category": "Python"
+    },
+    {
+      "id": "zeoyxabm",
+      "image": "certificados_webp/ZEOYXABM_pagina_001.webp",
+      "name": "Princípios da Cibersegurança",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "ZEOYXABM",
+      "description": "Princípios fundamentais de segurança da informação e cibersegurança.",
+      "pdf_url": "/static/certificados/ZEOYXABM.pdf",
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "qdwgonnn",
+      "image": "certificados_webp/QDWGONNN_pagina_001.webp",
+      "name": "Cibersegurança Essencial: Bases para Seus Projetos com Dados e IA",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "QDWGONNN",
+      "description": "Bases de cibersegurança aplicadas a projetos de dados e IA.",
+      "pdf_url": "/static/certificados/QDWGONNN.pdf",
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "0qildvep",
+      "image": "certificados_webp/0QILDVEP_pagina_001.webp",
+      "name": "Tópicos em Engenharia Social",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "0QILDVEP",
+      "description": "Conceitos de engenharia social e riscos ligados ao fator humano em segurança.",
+      "pdf_url": "/static/certificados/0QILDVEP.pdf",
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "v7nhaxze",
+      "image": "certificados_webp/V7NHAXZE_pagina_001.webp",
+      "name": "Introdução ao DevSecOps",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "V7NHAXZE",
+      "description": "Introdução à integração de segurança no ciclo DevOps (DevSecOps).",
+      "pdf_url": "/static/certificados/V7NHAXZE.pdf",
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "shbleixq",
+      "image": "certificados_webp/SHBLEIXQ_pagina_001.webp",
+      "name": "Introdução a Coleta e Análise de Segurança Cibernética",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "SHBLEIXQ",
+      "description": "Noções de coleta e análise de dados para segurança cibernética.",
+      "pdf_url": "/static/certificados/SHBLEIXQ.pdf",
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "gnral2xm",
+      "image": "certificados_webp/GNRAL2XM_pagina_001.webp",
+      "name": "Conceitos e Práticas de Sistemas Operacionais e Máquinas Virtuais",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "GNRAL2XM",
+      "description": "Fundamentos de sistemas operacionais e uso de máquinas virtuais.",
+      "pdf_url": "/static/certificados/GNRAL2XM.pdf",
+      "category": "Cibersegurança"
+    },
+    {
+      "id": "ayccw8nf",
+      "image": "certificados_webp/AYCCW8NF_pagina_001.webp",
+      "name": "Desafios de Projetos: Crie um Portfólio Vencedor",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "AYCCW8NF",
+      "description": "Boas práticas para estruturar e apresentar um portfólio de projetos.",
+      "pdf_url": "/static/certificados/AYCCW8NF.pdf",
+      "category": "Carreira & Portfólio"
+    },
+    {
+      "id": "nbdmyahk",
+      "image": "certificados_webp/NBDMYAHK_pagina_001.webp",
+      "name": "Desafios de Código: Aperfeiçoe Sua Lógica e Pensamento Computacional",
+      "issuer": "DIO",
+      "year": "2026",
+      "credential_id": "NBDMYAHK",
+      "description": "Prática de lógica e pensamento computacional com desafios de código.",
+      "pdf_url": "/static/certificados/NBDMYAHK.pdf",
+      "category": "Carreira & Portfólio"
+    }
+  ]
+}

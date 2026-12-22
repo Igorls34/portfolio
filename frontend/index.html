@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="no-js">
+
+<head>
+    <script>document.documentElement.className = 'js';</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sites, Automações e IA em Volta Redonda | IgorDev</title>
+    <meta name="description" content="Crio sites, automações e inteligência artificial para empresas de Volta Redonda e região. Conheça meu trabalho, meus projetos e certificações.">
+    <meta name="author" content="Igor Laurindo">
+    <meta name="theme-color" content="#050505">
+    <script>(function(){try{var t=localStorage.getItem('portfolio_theme'); if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';} document.documentElement.setAttribute('data-theme',t); var m=document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute('content', t==='light'?'#f6f8fc':'#050505');}catch(e){}})();</script>
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="./assets/css/navigation.css">
+    <link rel="stylesheet" href="./assets/css/hero.css">
+    <link rel="stylesheet" href="./assets/css/sections.css">
+    <link rel="stylesheet" href="./assets/css/contact.css">
+    <link rel="stylesheet" href="./assets/css/pages.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+  <link rel="stylesheet" href="./assets/css/effects.css">
+  <link rel="stylesheet" href="./assets/css/chat.css">
+    <style>
+        .content-error { display: none; max-width: 1120px; margin: 96px auto 0; padding: 0 20px; position: relative; z-index: 5; }
+        .content-error__inner { background: rgba(239, 68, 68, 0.10); border: 1px solid rgba(248, 113, 113, 0.28); color: #fecaca; padding: 22px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .content-error__title { font-weight: 700; margin: 0 0 8px; color: #fff; font-size: 1.05rem; }
+        .content-error__msg { margin: 0 0 16px; color: #fca5a5; line-height: 1.6; } html[data-theme="light"] .content-error__inner{color:#7f1d1d; background: rgba(254,226,226,.95);} html[data-theme="light"] .content-error__msg{color:#991b1b;}
+        .skeleton-line { height: 14px; border-radius: 999px; background: linear-gradient(90deg, rgba(255,255,255,0.05), rgba(255,255,255,0.12), rgba(255,255,255,0.05)); background-size: 200% 100%; margin: 10px 0; animation: skpulse 1.4s ease-in-out infinite; }
+        .skeleton-line.lg { height: 28px; width: min(420px, 75%); }
+        .skeleton-line.md { width: min(520px, 90%); }
+        .skeleton-line.sm { width: min(280px, 60%); }
+        @keyframes skpulse { 0%{background-position: 200% 0} 100%{background-position: -200% 0} }
+        .api-badge { position: fixed; left: 16px; bottom: 16px; z-index: 30; font-size: 11px; color: var(--text-muted); background: var(--header-bg-scrolled); border: 1px solid var(--border-color); padding: 8px 12px; border-radius: 999px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+        .api-badge strong { color: #93c5fd; font-weight: 700; }
+        @media (max-width: 992px) { .api-badge { bottom: 14px; left: 14px; } }
+        @media (max-width: 576px) { .api-badge { display: none; } }
+
+        /* Landing split */
+        .home-proof { padding: 0 0 10px; position: relative; }
+        .proof-strip { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:18px; margin-top: -18px; position:relative; z-index:2; }
+        .proof-card { position:relative; overflow:hidden; background: linear-gradient(180deg, var(--surface-soft-2), var(--surface-soft)); border:1px solid var(--border-color); border-radius:22px; padding:24px 22px 22px; box-shadow: var(--shadow-soft); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease, background-color .25s ease; }
+        .proof-card::before { content:""; position:absolute; top:0; left:18px; right:18px; height:2px; border-radius:999px; background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity:.85; }
+        .proof-card:hover { transform: translateY(-4px); border-color: rgba(59,130,246,.30); box-shadow: 0 18px 40px rgba(0,0,0,.18); }
+        .proof-card__label { display:inline-flex; align-items:center; gap:10px; color: var(--text-muted); font-size:.76rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; margin:0 0 14px; }
+        .proof-card__label::before { content:""; width:7px; height:7px; border-radius:50%; background: var(--primary); box-shadow: 0 0 0 4px rgba(59,130,246,.12); flex:0 0 auto; }
+        .proof-card__value { font-size: clamp(1.7rem, 2.6vw, 2.1rem); font-weight:800; color:var(--text-white); line-height:1.05; margin:0 0 10px; letter-spacing:-.03em; }
+        .proof-card__value span { color: var(--primary); }
+        .proof-card__text { color:var(--text-muted); margin:0; line-height:1.7; font-size:.94rem; max-width: 32ch; }
+        .explore-section { padding: 70px 0 20px; position:relative; }
+        .explore-grid { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:24px; }
+        .explore-card { position:relative; overflow:hidden; background: linear-gradient(180deg, var(--surface-soft-2), var(--surface-soft)); border:1px solid var(--border-color); border-radius:28px; padding:30px; min-height: 260px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:var(--shadow-soft); }
+        .explore-card:before { content:""; position:absolute; inset:auto -60px -60px auto; width:180px; height:180px; border-radius:50%; background: radial-gradient(circle, rgba(59,130,246,.22), transparent 68%); pointer-events:none; }
+        .explore-card--certs:before { background: radial-gradient(circle, rgba(96,165,250,.20), transparent 68%); }
+        .explore-card__eyebrow { color:#93c5fd; font-weight:700; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px; }
+        .explore-card--certs .explore-card__eyebrow { color:#93c5fd; }
+        .explore-card h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin:0 0 12px; color:var(--text-white); letter-spacing:-.02em; }
+        .explore-card p { color: var(--text-muted); line-height:1.75; margin:0 0 20px; max-width: 48ch; }
+        .explore-card__meta { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
+        .explore-pill { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background: var(--surface-soft); border:1px solid var(--border-color); color:var(--text-muted); font-size:.84rem; }
+        .explore-actions { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+        .explore-note { color: var(--text-muted); font-size:.92rem; margin-top:14px; }
+        @media (max-width: 991px){ .proof-strip, .explore-grid { grid-template-columns: 1fr; } .explore-card{min-height:auto;} .proof-card__text{max-width:none;} }
+    </style>
+</head>
+
+<body data-page="home">
+
+    <a href="#main-content" class="skip-to-content">Pular para o conteúdo</a>
+    <div class="scroll-progress"></div>
+
+    <header>
+        <div class="header-container">
+            <a href="./index.html" class="logo">Igor<span>Dev</span></a>
+            <div class="nav-actions">
+              <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ativar modo claro" aria-pressed="false" title="Modo claro">
+                <i class="fa-solid fa-sun"></i><span data-theme-label>Claro</span>
+              </button>
+              <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                  <i class="fa-solid fa-bars"></i>
+              </button>
+            </div>
+            <nav class="nav-menu" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#home" data-track="nav_home" data-track-kind="nav">Início</a></li>
+                    <li><a href="#about" data-track="nav_about" data-track-kind="nav">Sobre</a></li>
+                    <li><a href="#services" data-track="nav_services" data-track-kind="nav">O que eu faço</a></li>
+                    <li><a href="./projetos.html" data-track="nav_projects_page" data-track-kind="nav">Projetos</a></li>
+                    <li data-cert-nav><a href="./certificacoes.html" data-track="nav_certs_page" data-track-kind="nav">Certificações</a></li>
+                    <li><a href="#contact" data-track="nav_contact" data-track-kind="nav">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <div id="content-error" class="content-error" aria-live="polite"></div>
+
+        <!-- Hero (landing) -->
+        <section class="hero-section" id="home" aria-label="Início">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-bg-gradient"></div>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-greeting reveal fx-blink-cursor" id="hero-greeting">Carregando...</span>
+                    <h1 class="hero-title" id="hero-title">Portfólio</h1>
+                    <p class="hero-tagline" id="hero-tagline"><span class="skeleton-line md" style="display:inline-block;min-width:220px;"></span></p>
+                    <p class="hero-description" id="hero-description">
+                        <span class="skeleton-line md" style="display:block;"></span>
+                        <span class="skeleton-line lg" style="display:block;"></span>
+                        <span class="skeleton-line sm" style="display:block;"></span>
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#contact" id="hero-whatsapp-cta" class="btn btn-primary" data-track="cta_whatsapp_hero" data-track-kind="whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> <span class="fx-text-shimmer fx-text-shimmer--white">Vamos conversar</span></a>
+                        <a href="#about" class="btn btn-secondary" data-track="cta_sobre_hero" data-track-kind="cta">Conhecer meu trabalho</a>
+                    </div>
+                </div>
+
+                
+            </div>
+        </section>
+
+        <!-- WhatsApp Floating Button -->
+        <a href="https://wa.me/5524998574876?text=Oi%20IgorDev!%20Gostaria%20de%20falar%20sobre%20um%20projeto." id="whatsapp-float" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <section class="home-proof" aria-label="Destaques">
+            <div class="section-container container" style="padding-top: 10px; padding-bottom: 10px;">
+                <div class="proof-strip">
+                    <div class="proof-card reveal">
+                        <p class="proof-card__label">Foco</p>
+                        <p class="proof-card__value">Web + IA</p>
+                        <p class="proof-card__text">Sites, automações e soluções práticas para tirar ideias do papel.</p>
+                    </div>
+                    <div class="proof-card reveal reveal-d2">
+                        <p class="proof-card__label">Projetos</p>
+                        <p class="proof-card__value"><span id="projects-count">0</span></p>
+                        <p class="proof-card__text">Trabalhos e estudos aplicados, do front-end a integrações com APIs.</p>
+                    </div>
+                    <div class="proof-card reveal reveal-d3">
+                        <p class="proof-card__label">Certificações</p>
+                        <p class="proof-card__value"><span id="certs-count">0</span></p>
+                        <p class="proof-card__text">Formação contínua em dados, Python, IA e cibersegurança.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider" aria-hidden="true"></div>
+
+        <!-- About -->
+        <section class="about-section" id="about" aria-label="Sobre">
+            <div class="section-container container">
+                <div class="about-grid">
+                    
+
+                    <div class="about-content reveal-right">
+                        <p class="eyebrow" id="about-eyebrow">Sobre</p>
+                        <h2 class="text-reveal" id="about-title">Carregando...</h2>
+                        <div id="about-paragraphs">
+                            <p><span class="skeleton-line md" style="display:block;"></span></p>
+                            <p><span class="skeleton-line md" style="display:block;"></span></p>
+                        </div>
+                        <br>
+                        <a href="#" id="about-resume" class="btn btn-secondary" data-track="cta_curriculo" data-track-kind="download" target="_blank" rel="noopener">Currículo Completo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider" aria-hidden="true"></div>
+
+        <!-- What I do / Skills -->
+        <section class="skills-section" id="services" aria-label="O que eu faço">
+            <div class="section-container container">
+                <h2 class="section-title">O que eu <em class="hl">faço</em></h2>
+                <p class="section-intro" style="max-width: 760px; margin: -10px auto 34px; text-align:center; color: var(--text-muted); line-height:1.8;">Transformo necessidades em soluções digitais com foco em clareza, performance e resultado.</p>
+                <div class="skills-grid row g-3" id="skills-grid" aria-live="polite">
+                    <!-- carregado dinamicamente pela API -->
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider" aria-hidden="true"></div>
+
+        <!-- Deep dive links -->
+        <section class="explore-section" id="explore" aria-label="Conheça mais">
+            <div class="section-container container" style="padding-top: 10px;">
+                <p class="eyebrow">Quer ver mais a fundo?</p>
+                <h2 class="section-title" style="margin-bottom: 18px;">Conheça meu lado <em class="hl">técnico</em></h2>
+                <p class="section-intro" style="max-width: 760px; margin: 0 0 28px; color: var(--text-muted); line-height:1.8;">Separei os detalhes para quem quiser explorar com calma: projetos que já construí e certificações que comprovam minha base.</p>
+
+                <div class="explore-grid">
+                    <article class="explore-card reveal-left">
+                        <div>
+                            <p class="explore-card__eyebrow">Portfólio técnico</p>
+                            <h3 class="fx-text-shimmer">Projetos que viraram solução</h3>
+                            <p>Aplicações web, automações, bots, estudos de dados e experiências práticas que mostram como eu penso e executo.</p>
+                            <div class="explore-card__meta">
+                                <span class="explore-pill"><i class="fa-solid fa-code" aria-hidden="true"></i> <span id="projects-count-inline"><span id="projects-count-2"></span></span> projetos</span>
+                                <span class="explore-pill"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> casos e repositórios</span>
+                            </div>
+                        </div>
+                        <div class="explore-actions">
+                            <a class="btn btn-primary" href="./projetos.html">Ver projetos</a>
+                        </div>
+                    </article>
+
+                    <article class="explore-card explore-card--certs reveal-right" data-cert-section>
+                        <div>
+                            <p class="explore-card__eyebrow">Formação & credenciais</p>
+                            <h3 class="fx-text-shimmer">Certificações e aprendizado contínuo</h3>
+                            <p>Uma trilha de estudos em Python, dados, IA, automação e cibersegurança que sustenta meu trabalho na prática.</p>
+                            <div class="explore-card__meta">
+                                <span class="explore-pill"><i class="fa-solid fa-certificate" aria-hidden="true"></i> <span id="certs-count-2"></span> certificações</span>
+                                <span class="explore-pill"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> base técnica</span>
+                            </div>
+                        </div>
+                        <div class="explore-actions">
+                            <a class="btn btn-secondary" href="./certificacoes.html">Ver certificações</a>
+                        </div>
+                    </article>
+                </div>
+                <p class="explore-note">Prefere ir direto ao ponto? Me chama e eu te conto o que faz mais sentido para o seu projeto.</p>
+            </div>
+        </section>
+
+        <div class="section-divider" aria-hidden="true"></div>
+
+        <!-- Contact -->
+        <section id="contact" aria-label="Contato">
+            <div class="contact-container">
+                <div class="contact-info reveal-left">
+                    <h2 class="text-reveal fx-text-glow-pulse" id="contact-title">Vamos <em class="hl">conversar?</em></h2>
+                    <p id="contact-description">Carregando informações de contato...</p>
+                    <div class="direct-channels" id="contact-channel"></div>
+                    <div class="social-links" id="contact-social"></div>
+                </div>
+
+                <form id="contact-form" class="contact-form reveal-right">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" data-track-form="name" placeholder="Seu nome aqui" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" data-track-form="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">WhatsApp</label>
+                        <input type="tel" id="phone" name="phone" data-track-form="phone" placeholder="(24) 99999-8888" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" data-track-form="message" rows="5" placeholder="Descreva brevemente o seu projeto..." required></textarea>
+                    </div>
+                    <div class="hp-field" aria-hidden="true">
+                        <label for="website">Não preencha este campo</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+                    <button type="submit" id="submit-btn" class="btn-submit" data-track="form_enviar">Enviar pelo WhatsApp</button>
+                    <p class="form-legal">Ao enviar, você concorda com a <a href="./privacidade.html">Política de Privacidade</a>.</p>
+                    <div id="form-message" style="margin-top: 20px; font-weight: 500;"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+    <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+            <a href="./index.html" class="site-footer__logo">Igor<span>Dev</span></a>
+            <p class="site-footer__tagline">Sites, automações e IA para Volta Redonda e região.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Navegação do rodapé">
+            <h4>Navegação</h4>
+            <ul>
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./projetos.html">Projetos</a></li>
+                <li><a href="./certificacoes.html">Certificações</a></li>
+                <li><a href="./index.html#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="site-footer__bottom">
+        <div class="container">
+            <p>&copy; 2026 IgorDev. Todos os direitos reservados.</p>
+            <p class="footer-legal"><a href="./privacidade.html">Política de Privacidade</a></p>
+        </div>
+    </div>
+</footer>
+
+    <div class="api-badge" aria-hidden="true">Conteúdo via <strong>API REST</strong> (protótipo local)</div>
+
+    <script>window.PORTFOLIO_API_BASE = window.PORTFOLIO_API_BASE || 'http://127.0.0.1:5000/api/v1';</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/theme.js"></script>
+  <script src="./assets/js/core.js"></script>
+    <script src="./assets/js/api.js"></script>
+    <script src="./assets/js/content.js"></script>
+    <script src="./assets/js/visual-effects.js"></script>
+    <script src="./assets/js/navigation.js"></script>
+    <script src="./assets/js/script.js"></script>
+
+  <script src="./assets/js/chat.js"></script>
+</body>
+</html>
