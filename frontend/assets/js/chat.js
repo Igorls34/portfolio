@@ -150,7 +150,7 @@
       try {
         var res = await fetch(CHAT_URL, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'ngrok-skip-browser-warning': 'true' },
           body: JSON.stringify({
             message: history[history.length - 1].content,
             history: history.slice(0, -1)
