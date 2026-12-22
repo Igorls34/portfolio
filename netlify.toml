@@ -1,0 +1,6 @@
+# Netlify — portfólio (frontend estático)
+# O frontend é HTML/CSS/JS puro (sem build). Diretório de publicação: frontend/.
+# A URL da API (backend) vem de frontend/config.js.
+
+[build]
+  publish = "frontend"
