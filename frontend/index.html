@@ -35,10 +35,6 @@
         .skeleton-line.md { width: min(520px, 90%); }
         .skeleton-line.sm { width: min(280px, 60%); }
         @keyframes skpulse { 0%{background-position: 200% 0} 100%{background-position: -200% 0} }
-        .api-badge { position: fixed; left: 16px; bottom: 16px; z-index: 30; font-size: 11px; color: var(--text-muted); background: var(--header-bg-scrolled); border: 1px solid var(--border-color); padding: 8px 12px; border-radius: 999px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
-        .api-badge strong { color: #93c5fd; font-weight: 700; }
-        @media (max-width: 992px) { .api-badge { bottom: 14px; left: 14px; } }
-        @media (max-width: 576px) { .api-badge { display: none; } }
 
         /* Landing split */
         .home-proof { padding: 0 0 10px; position: relative; }
@@ -298,7 +294,6 @@
     </div>
 </footer>
 
-    <div class="api-badge" aria-hidden="true">Conteúdo via <strong>API REST</strong> (protótipo local)</div>
 
     <script src="./config.js"></script>
   <script>window.PORTFOLIO_API_BASE = window.PORTFOLIO_API_BASE || 'http://127.0.0.1:5000/api/v1';</script>

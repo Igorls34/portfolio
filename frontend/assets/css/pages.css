@@ -475,7 +475,6 @@ em.hl {
 html[data-theme="light"] .admin-btn.primary { color:#fff; }
 html[data-theme="light"] .content-error__inner { background: rgba(254,226,226,0.9); color:#7f1d1d; }
 html[data-theme="light"] .content-error__msg { color:#991b1b; }
-html[data-theme="light"] .api-badge { background: rgba(255,255,255,.85); color:#334155; border-color: rgba(15,23,42,.08); }
 html[data-theme="light"] .meta-pill { color:#1d4ed8; }
 
 html[data-theme="light"] .proof-card,
